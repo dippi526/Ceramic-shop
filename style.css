@@ -1,0 +1,190 @@
+.font-georgia 
+{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.font-serif 
+{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.ls-1 
+{
+    letter-spacing: 1px;
+}
+
+.bg-journey 
+{
+    background-color: rgb(241, 244, 241);
+}
+
+.bg-about 
+{
+    background-color: rgb(2, 80, 72);
+}
+
+.bg-best 
+{
+    background-color: rgb(241, 244, 241);
+}
+
+.no-hover:hover 
+{
+    background-color: transparent !important;
+    color: inherit !important;
+}
+
+.text-custom-green 
+{
+    color: rgb(2, 80, 72) !important;
+}
+
+.custom-btn-border 
+{
+    border: rgb(2, 80, 72) 1px solid !important;
+}
+
+/* image left */
+.move-left 
+{
+    left: -120px;
+}
+
+.img-wrapper 
+{
+    transition: transform 0.3s ease-in-out;
+}
+
+.img-wrapper:hover 
+{
+    transform: scale(1.05);
+}
+
+.bg-fix 
+{
+    background-image: url(images/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 80vh;
+}
+
+.coustom-pd
+{
+    padding: 5% 10% 0 10% !important;
+}
+
+.about-hero
+{
+    margin-bottom: -10%;
+}
+
+.about-hero1
+{
+    margin-top: -25%;
+}
+
+.about-hero2
+{
+    margin-bottom: -8%;
+}
+.custom-fs
+{
+    font-size: 4.7rem;
+}
+
+.story
+{
+    height: 60vh;
+}
+
+.custom-fs1
+{
+    font-size: 3rem;
+}
+
+.custom-mg 
+{
+    margin: 8%  0 !important;
+}
+
+.product-card 
+{
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover 
+{
+  transform: translateY(-5px);
+}
+
+.img-container 
+{
+  position: relative;
+  overflow: hidden;
+}
+
+.add-to-cart-icon 
+{
+  opacity: 0;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid rgb(2, 80, 72);
+}
+
+.add-to-cart-icon:hover 
+{
+  background-color: rgb(2, 80, 72);
+  color: white !important;
+}
+
+.img-container:hover .add-to-cart-icon 
+{
+  opacity: 1;
+  display: inline-block !important;
+}
+
+#cart-popup 
+{
+  position: fixed;
+    top: 0;
+    right: 0;
+    width: 350px;
+    height: 100vh;
+    background: white;
+    box-shadow: -3px 0 15px rgba(0,0,0,0.2);
+    padding: 20px;
+    display: none;
+    flex-direction: column;
+    z-index: 1050;
+    overflow-y: auto;
+  
+}
+
+#cart-popup.show
+{
+    display: flex;
+    /* right: 0; */
+}
+
+ /* Navbar cart badge */
+  .badge 
+  { 
+    font-size: 0.75rem; 
+}
+
+.cart-count {
+  font-size: 0.75rem;
+  padding: 0.3em 0.5em;
+  transform: translate(-50%, -50%);
+  min-width: 22px;
+  text-align: center;
+  border-radius: 50%;
+  background-color: #dc3545;
+  color: white;
+  position: absolute;
+  top: 5px;
+  right: -10px;
+}
+
+

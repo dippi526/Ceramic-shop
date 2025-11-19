@@ -1,0 +1,130 @@
+[
+  {
+    "id":1,
+    "img": "images/product7.jpg",
+    "category": "Pottery",
+    "name": "Ceramic Bottles",
+    "price": "$249.00",
+    "popularity": 90,
+    "dateAdded": "2025-01-05",
+    "rating": 4.4
+  },
+  {
+    "id":2,
+    "img": "images/product1.jpg",
+    "category": "Ceramic",
+    "name": "Ceramic Cup",
+    "price": "$189.00",
+    "oldPrice": "$237.00",
+    "sale": true,
+    "popularity": 82,
+    "dateAdded": "2025-09-15",
+    "rating": 4.8
+  },
+  {
+    "id":3,
+    "img": "images/product8.jpg",
+    "category": "Ceramic",
+    "name": "Ceramic Drink Coasters",
+    "price": "$99.00",
+    "oldPrice": "$157.00",
+    "sale": true,
+    "popularity": 95,
+    "dateAdded": "2025-09-20",
+    "rating": 3.8
+  },
+  {
+    "id":4,
+    "img": "images/product9.jpg",
+    "category": "Ceramic",
+    "name": "Ceramic Garden Pots",
+    "price": "$159.00",
+    "oldPrice": "$179.00",
+    "sale": true,
+    "popularity": 70,
+    "dateAdded": "2025-08-30",
+    "rating": 4.3
+  },
+  {
+    "id":5,
+    "img": "images/product10.jpg",
+    "category": "Ceramic",
+    "name": "Ceramic Pastel Plates",
+    "price": "$209.00",
+    "oldPrice": "$239.00",
+    "sale": true,
+    "popularity": 88,
+    "dateAdded": "2025-09-10",
+    "rating": 2.8
+  },
+  {
+    "id":6,
+    "img": "images/product11.jpg",
+    "category": "Pottery",
+    "name": "Ceramic Plant Pots",
+    "price": "$139.00",
+    "popularity": 77,
+    "dateAdded": "2025-09-25",
+    "rating": 4.4
+  },
+  {
+    "id":7,
+    "img": "images/product2.jpg",
+    "category": "Ceramic",
+    "name": "Ceramic Planter",
+    "price": "$299.00",
+    "oldPrice": "$349.00",
+    "sale": true,
+    "popularity": 83,
+    "dateAdded": "2025-09-05",
+    "rating": 4.7
+  },
+  {
+    "id":8,
+    "img": "images/product3.jpg",
+    "category": "Ceramic",
+    "name": "Ceramic Plates",
+    "price": "$119.00",
+    "oldPrice": "$179.00",
+    "sale": true,
+    "popularity": 91,
+    "dateAdded": "2025-10-10",
+    "rating": 3.6
+  },
+  {
+    "id":9,
+    "img": "images/product4.jpg",
+    "category": "Ceramic",
+    "name": "Ceramic Plates and Bowls",
+    "price": "$209.00",
+    "oldPrice": "$249.00",
+    "sale": true,
+    "popularity": 73,
+    "dateAdded": "2025-08-20",
+    "rating": 3.9
+  },
+  {
+    "id":10,
+    "img": "images/product5.jpg",
+    "category": "Ceramic",
+    "name": "Ceramic Plates and Spoons",
+    "price": "$299.00",
+    "oldPrice": "$349.00",
+    "sale": true,
+    "popularity": 85,
+    "dateAdded": "2025-09-18",
+    "rating": 4.0
+  },
+  {
+    "id":11,
+    "img": "images/product6.jpg",
+    "category": "Pottery",
+    "name": "Ceramic Vases and Planters",
+    "price": "$217.00",
+    "oldPrice": "$247.00",
+    "sale": true,
+    "popularity": 92,
+    "dateAdded": "2025-10-05",
+    "rating": 4.8
+  }
+]

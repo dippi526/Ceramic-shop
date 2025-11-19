@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Ceramic</title>
+
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-about coustom-pd py-3">
+        <div class="container-fluid ">
+            <!-- logo -->
+            <a class="navbar-brand font-georgia fs-4 " href="#">CeramicShop</a>
+
+            <!-- Toggler (visible only in small screens) -->
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Nav Links -->
+            <div class="collapse navbar-collapse justify-content-center " id="navbarNav">
+                <ul class="navbar-nav gap-3 text-white">
+                    <li class="nav-item"><a class="nav-link text-white" href="index.html">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="about.html">ABOUT</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="shop.html">SHOP</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+
+            <!-- Cart Icon -->
+            <div class="position-relative d-none d-md-block">
+                <a id="cart-icon" href="javascript:void(0)" class="text-white fs-3">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+                <span class="cart-count badge bg-danger position-absolute top-0 start-100 translate-middle rounded-pill">0</span>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Cart Popup -->
+    <div id="cart-popup">
+        <div class="d-flex justify-content-between align-items-center">
+            <h5 class="text-custom-green">Your Cart</h5>
+            <button id="close-cart" class="btn btn-sm btn-outline-success">×</button>
+        </div>
+        <div id="cart-items" class="mt-3"></div>
+        <hr>
+        <div class="d-flex justify-content-between fw-bold mb-3">
+            <span>Total:</span>
+            <span id="cart-total">$0</span>
+        </div>
+        <button class="btn btn-success w-100">Checkout</button>
+    </div>
+
+
+    <!-- Contact Us -->
+    <section class="bg-about coustom-pd ">
+        <div class="container-fluid text-white mb-4 ">
+            <div class="row justify-content-center align-items-center">
+
+                <!-- For left text -->
+                <div class="col-md-6 col-sm-6">
+                    <h1 class=" custom-fs1 ls-1 font-georgia ">Contact Us</h1>
+                    <p>We're here to assist you in any way we can. Whether you have questions about our products, need
+                        personalized recommendations, or simply want to connect with our team, don't hesitate to reach
+                        out.</p>
+                </div>
+                
+                <!-- For right Image -->
+                <div class="col-md-6 col-sm-6 text-center ">
+                    <img src="images/product6.jpg" class="img-fluid about-hero2" alt="Ceramic Vase">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get In Touch -->
+    <section>
+        <div class="container-fluid coustom-pd custom-mg">
+            <div class="row justify-content-center align-items-center">
+                <!-- For Left content -->
+                <div class="col-md-6 col-sm-6 ">
+                    <h1 class="font-georgia text-custom-green">Get In Touch</h1>
+                    <p class="text-muted">Share some details here. This is Flexible section where you can share anything
+                        you want. It could be details or some information.</p>
+
+                    <!-- Address -->
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="bi bi-geo-alt fs-4 me-3 text-success"></i>
+                        <div>
+                            <h6 class="mb-1 text-custom-green">Address</h6>
+                            <p class="mb-0 text-muted">2972 Westheimer Rd. Santa Ana, Illinois 85486</p>
+                        </div>
+                    </div>
+                    <hr>
+
+                    <!-- Phone -->
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="bi bi-telephone fs-4 me-3 text-success"></i>
+                        <div>
+                            <h6 class="mb-1 text-custom-green">Phone</h6>
+                            <p class="mb-0 text-muted">(+91) 987 654 321</p>
+                        </div>
+                    </div>
+                    <hr>
+
+                    <!-- Email -->
+                    <div class="d-flex align-items-start">
+                        <i class="bi bi-envelope fs-4 me-3 text-success"></i>
+                        <div>
+                            <h6 class="mb-1 text-custom-green">Email</h6>
+                            <p class="mb-0 text-muted">info@contact.co</p>
+                        </div>
+                    </div>
+                    <hr>
+
+                    <!-- Follow Social Media Icons -->
+                    <h6 class="mb-3 text-custom-green ls-1">Follow</h6>
+                    <div class="d-flex gap-3 ">
+
+                        <a href="#" class="text-custom-green fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-custom-green fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-custom-green fs-4"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-custom-green fs-4"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE FORM -->
+                <div class="col-md-6 col-sm-6 bg-best ">
+                    <form class="p-4">
+                        <div class="">
+                            <label class="form-label fw-bold text-muted">Name <span>*</span></label>
+                            <div class="row">
+                                <div class="col mb-3 text-secondary">
+                                    <input type="text" class="form-control rounded-0 border-0 p-2" required>First
+                                </div>
+                                <div class="col text-secondary">
+                                    <input type="text" class="form-control rounded-0 border-0 p-2" required>Last
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold text-muted">Email <span>*</span></label>
+                            <input type="email" class="form-control rounded-0 border-0 p-2 " required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold text-muted ">Comment or Message</label>
+                            <textarea class="form-control rounded-0 border-0 p-2" rows="5"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="btn btn-outline-success px-4 py-2 ls-1 rounded-0 mb-4">SUBMIT</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FaQs -->
+    <section>
+        <div class="container-fluid bg-best coustom-pd">
+            <div class="row py-5">
+                <!-- For Left content -->
+                <div class="col-md-6 col-sm-6">
+                    <h1 class="font-georgia text-custom-green">FAQS</h1>
+                    <p class="text-muted">Find answers to common questions about our ceramic products, ordering,
+                        shipping, care, and more. If you need further information, feel free to contact our support
+                        team.</p>
+                </div>
+
+                <!-- For Right content -->
+                <div class="col-md-6 col-sm-6">
+                    <div class="accordion " id="faqAccordion">
+
+                        <!-- Item 1 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-white rounded-0" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapse1">
+                                    <div>
+                                        <strong class="text-custom-green font-georgia">Ordering and
+                                            Shipping</strong><br>
+                                    </div>
+                                </button>
+                            </h2>
+                            <div id="collapse1" class="accordion-collapse collapse " data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Find answers to questions about the ordering process, shipping options, delivery
+                                    times, and tracking your ceramic product shipments.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-white rounded-0" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapse2">
+                                    <div>
+                                        <strong class="text-custom-green font-georgia">Product Care and
+                                            Maintenance</strong><br>
+                                    </div>
+                                </button>
+                            </h2>
+                            <div id="collapse2" class="accordion-collapse collapse " data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Learn how to care for and maintain your ceramic products to ensure their longevity
+                                    and beauty. Get tips on cleaning, handling, and preserving your pieces.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-white rounded-0" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapse3">
+                                    <div>
+                                        <strong class="text-custom-green font-georgia">Returns and Refunds</strong><br>
+                                    </div>
+                                </button>
+                            </h2>
+                            <div id="collapse3" class="accordion-collapse collapse " data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Discover our policies on returns and refunds. This section explains how to initiate
+                                    a return, the eligibility criteria, and the refund process for your ceramic
+                                    purchases.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 4 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-white rounded-0" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapse4">
+                                    <div>
+                                        <strong class="text-custom-green font-georgia">Custom Orders and
+                                            Personalization</strong><br>
+                                    </div>
+                                </button>
+                            </h2>
+                            <div id="collapse4" class="accordion-collapse collapse " data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Interested in custom or personalized ceramic products? Here, you’ll find information
+                                    on how to place custom orders and personalize your items to make them uniquely
+                                    yours.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 5 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-white rounded-0" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapse5">
+                                    <div>
+                                        <strong class="text-custom-green font-georgia">Contact and Customer
+                                            Support</strong><br>
+                                    </div>
+                                </button>
+                            </h2>
+                            <div id="collapse5" class="accordion-collapse collapse " data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Have questions or need assistance? Find details on how to get in touch with our
+                                    customer support team, including contact information and response times. We’re here
+                                    to help with any inquiries you may have.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Last Section -->
+    <section class="bg-best py-5">
+        <div class="container-fluid">
+            <div class="row">
+
+                <!-- Left Image Column -->
+                <div class="col-md-6 col-sm-6 p-0">
+                    <img src="images/footer-cta.jpg" alt="Footer CTA" class="img-fluid w-100 h-100"
+                        style="object-fit: cover;">
+                </div>
+
+                <!-- Right Text Column -->
+                <div
+                    class="col-md-6 col-sm-6 bg-about text-white d-flex flex-column justify-content-center align-items-start p-5 ">
+                    <h4 class="font-georgia mb-4 fs-2">
+                        Uncover the World of Ceramic Artistry <br> Start Your Journey Here!
+                    </h4>
+                    <button class="btn btn-outline-light px-4 py-2 ls-1 rounded-0 no-hover">
+                        SHOP NOW
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="container-fluid bg-best ">
+        <div class="d-flex justify-content-between align-items-center flex-wrap flex-md-nowwrap coustom-pd">
+
+            <!-- Logo -->
+            <h3 class="font-georgia mb-0 text-custom-green ">CeramicShop</h3>
+
+            <!-- Navigation Links -->
+            <div class="nav col-md-6 col-sm-2">
+                <ul class="nav gap-3 mx-auto mb-0 p-3">
+                    <li class="nav-item"><a href="index.html" class="nav-link px-0 text-custom-green ">HOME</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link px-0 text-custom-green ">ABOUT</a></li>
+                    <li class="nav-item"><a href="shop.html" class="nav-link px-0 text-custom-green ">SHOP</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link px-0 text-custom-green ">CONTACT</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Social Media Icons -->
+            <div class="d-flex gap-3 ms-3">
+                <a href="#" class="text-secondary fs-4"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-secondary fs-4"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="text-secondary fs-4"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-secondary fs-4"><i class="bi bi-youtube"></i></a>
+            </div>
+        </div>
+
+        <!--Horizontal Line  -->
+        <hr class="my-3 border-secondary">
+
+        <!-- Copyright -->
+        <div class="d-flex justify-content-between text-secondary coustom-pd py-3">
+            <p class="mb-0">Copyright © 2025</p>
+            <p class="mb-0">All rights reserved</p>
+        </div>
+        <a href="#" class="btn btn-outline-light btn-sm rounded-0">Scroll to Top</a>
+    </footer>
+
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
